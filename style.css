@@ -1,0 +1,115 @@
+:root {
+    --primary-text-color: #5c2c0a;
+    --accent-color: rgb(164, 6, 6);
+    --menu-bg-color: rgba(225, 187, 187, 0.95);
+    --main-bg-color: black;
+}
+
+body {
+    /* Usando a propriedade 'background' para agrupar várias configurações */
+    background: var(--main-bg-color) url(./images/mike-kenneally-TD4DBagg2wE-unsplash.jpg) no-repeat center center/cover;
+    font-family: Rubik, sans-serif;
+    padding: 0;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.menu {
+    /* Usar max-width e width em % torna o menu responsivo */
+    width: 90%;
+    max-width: 800px;
+    background-color: var(--menu-bg-color);
+    margin: 40px 0; /* A centralização já é feita pelo flexbox do body */
+    padding: 30px 40px;
+    border: solid 3px black;
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+    border-radius: 8px;
+}
+
+h1 {
+    font-size: 40px;
+    margin: 0 0 15px 0;
+    color: var(--primary-text-color);
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+
+h2 {
+    font-size: 30px;
+    margin: 20px 0 10px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px; /* Espaçamento entre o ícone e o texto */
+    color: var(--primary-text-color);
+}
+
+/* Estilo específico para os ícones nos títulos de seção, para não afetar outras imagens */
+h2 img {
+    width: 40px;
+    height: 40px;
+}
+
+hr {
+    height: 2px;
+    background-color: var(--accent-color);
+    border: none;
+    margin: 20px 0;
+}
+
+.item {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    transition: all 0.3s ease;
+}
+
+.item:hover {
+    transform: translateX(5px);
+}
+
+/* Para o nome do item. Seria ideal usar uma classe única como .item-name no HTML */
+.flavor, .dessert {
+    text-align: left;
+    /* A propriedade flex-grow faz com que este elemento ocupe o espaço restante */
+    flex-grow: 1;
+    font-weight: 500;
+}
+
+.price {
+    text-align: right;
+    /* flex-shrink: 0 garante que o preço não seja comprimido se o nome for muito longo */
+    flex-shrink: 0;
+    font-weight: 500;
+    padding-left: 20px; /* Adiciona um espaço mínimo entre o nome e o preço */
+}
+
+.established {
+    font-style: italic;
+    color: var(--primary-text-color);
+    margin-bottom: 20px;
+}
+  
+  /* FOOTER */
+  
+  footer {
+    font-size: 14px;
+    /* 'align-items' não funciona aqui. 'text-align' é o correto para centralizar o texto. */
+    text-align: center;
+  }
+  
+  .address {
+    margin-bottom: 5px;
+  }
+  
+  a, a:visited {
+    color: black;
+    text-decoration: none; /* Opcional: remove o sublinhado */
+    transition: color 0.3s ease; /* Efeito suave na mudança de cor */
+  }
+  
+  a:hover, a:active {
+    color: brown;
+  }
